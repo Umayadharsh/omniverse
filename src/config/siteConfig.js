@@ -151,13 +151,13 @@ export const siteConfig = {
     studentCoordinators: [
       {
         role: 'Student Coordinator',
-        name: 'Mohanapriya H J',
-        phone: '8939745922',
+        name: 'Wholimaan M',
+        phone: '+91 78456 82261',
       },
       {
         role: 'Student Coordinator',
         name: 'Maria Leonot X',
-        phone: '8190915069',
+        phone: '+91 81909 15059',
       },
     ],
     socials: [
